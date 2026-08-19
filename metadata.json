@@ -1,0 +1,6 @@
+{
+  "name": "GROW – Cùng em trưởng thành",
+  "description": "Nền tảng giáo dục giới tính tương tác dành cho học sinh THCS (lớp 6–9) chuẩn phong cách FPT Education: Hiện đại, Trực quan, Khoa học & Game hóa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
